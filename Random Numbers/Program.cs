@@ -85,8 +85,21 @@ namespace Random_Numbers
 
             Console.WriteLine("Welcome to the super cool magic ball ask it anything and it shall respond!");
             string question = Console.ReadLine();
+            Console.Clear();
+            Console.WriteLine("The magic ball is thinking");
+            Console.Clear();
+            Console.WriteLine("The magic ball is thinking.");
+            Thread.Sleep(500);
+            Console.Clear();
+            Console.WriteLine("The magic ball is thinking..");
+            Thread.Sleep(500);
+            Console.Clear();
             Console.WriteLine("The magic ball is thinking...");
-            Thread.Sleep(2000);
+            Thread.Sleep(500);
+            Console.Clear();
+            Console.WriteLine("The magic ball is thinking!");
+            Thread.Sleep(500);
+            Console.Clear();
             Random generator = new Random();
             int response = generator.Next(1, 21);
             if (response == 1)
